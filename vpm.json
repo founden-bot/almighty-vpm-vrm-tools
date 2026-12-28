@@ -1,0 +1,38 @@
+{
+  "name": "Almighty 3D VPM Repository",
+  "author": "Almighty 3D",
+  "url": "https://almighty.you/vpm/index.json",
+  "id": "you.almighty.vpm",
+  "packages": {
+    "you.almighty.vrm-checker": {
+      "versions": {
+        "1.0.0": {
+          "name": "you.almighty.vrm-checker",
+          "displayName": "Almighty VRM & VRChat Avatar Checker",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "description": "Local Unity Editor checker for VRChat PC/Quest performance rank, polygon/material counts, Humanoid rig, lip-sync visemes, blink BlendShapes, and texture VRAM. Includes Japanese, Traditional Chinese, and English UI.",
+          "author": {
+            "name": "Almighty 3D",
+            "email": "hello@almighty.you",
+            "url": "https://almighty.you/ja/vcc"
+          },
+          "license": "MIT",
+          "keywords": [
+            "vrchat",
+            "vrm",
+            "vtuber",
+            "avatar",
+            "performance",
+            "checker",
+            "vpm",
+            "alcom"
+          ],
+          "vpmDependencies": {},
+          "url": "https://almighty.you/downloads/you.almighty.vrm-checker-1.0.0.zip",
+          "zipSHA256": "9aed67d5fdcf0df131e655e48040d29c41162e97da4a2c419e779032e3e32193"
+        }
+      }
+    }
+  }
+}
