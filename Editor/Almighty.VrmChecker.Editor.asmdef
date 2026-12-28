@@ -1,0 +1,16 @@
+{
+  "name": "Almighty.VrmChecker.Editor",
+  "rootNamespace": "Almighty.VrmChecker",
+  "references": [],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
