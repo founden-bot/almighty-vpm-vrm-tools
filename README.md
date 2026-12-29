@@ -1,5 +1,9 @@
 # Almighty VRM & VRChat Avatar Checker (VCC / ALCOM VPM Package)
 
+[![openupm](https://img.shields.io/npm/v/you.almighty.vrm-checker?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/you.almighty.vrm-checker/)
+
+**Install via OpenUPM:** `openupm add you.almighty.vrm-checker` ([OpenUPM Package Page](https://openupm.com/packages/you.almighty.vrm-checker/))
+
 [![Add to VCC / ALCOM](https://img.shields.io/badge/VCC%20%2F%20ALCOM-Add%20VPM%20Repository-black)](https://almighty.you/ja/vcc?utm_source=github&utm_medium=readme&utm_campaign=vpm_ja)
 
 Unity 2022.3 (VRChat SDK3) Editor extension to inspect VRM & VRChat avatars locally before upload, with built-in **日本語 / 繁體中文 / English** UI.
