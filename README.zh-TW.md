@@ -1,5 +1,7 @@
 # VRChat VCC / ALCOM 免費角色效能檢查器與 VRM/MMD 資源（Almighty）
 
+**已正式上架 OpenUPM:** `openupm add you.almighty.vrm-checker` ([OpenUPM 套件頁面](https://openupm.com/packages/you.almighty.vrm-checker/))
+
 [English](README.md) | [日本語](README.ja.md) | **繁體中文** | [한국어](README.ko.md)
 
 提供可直接匯入 VTuber 軟體（VSeeFace、Warudo、Animaze）、VRChat（PC / Quest）、MikuMikuDance（MMD / PMX）、Blender、Unity 與 Godot 的 **CC0 授權（可商用、可改作、免標示來源）** 3D 綁骨角色與舞台素材。
