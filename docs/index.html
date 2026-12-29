@@ -5,20 +5,26 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Almighty VRM &amp; VRChat Avatar Checker (VCC / ALCOM VPM)</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans TC", sans-serif; color: #111; background: #fff; margin: 0; line-height: 1.7; }
+    body { overflow-wrap: anywhere; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans TC", sans-serif; color: #111; background: #fff; margin: 0; line-height: 1.7; }
     .wrap { max-width: 780px; margin: 0 auto; padding: 40px 20px 64px; }
     h1 { font-size: 28px; line-height: 1.3; margin: 0 0 12px; }
-    h2 { font-size: 20px; margin: 32px 0 10px; border-top: 1px solid #e5e7eb; padding-top: 24px; }
-    p, li { color: #374151; }
-    .card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin: 20px 0; }
+    h2 { font-size: 20px; margin: 32px 0 10px; border-top: 1px solid #e6e6e6; padding-top: 24px; }
+    p, li { color: #383838; }
+    .card { border: 1px solid #e6e6e6; border-radius: 12px; padding: 20px; margin: 20px 0; }
     .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
     .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid #111; color: #111; }
     .btn.primary { background: #111; color: #fff; }
-    code { background: #f3f4f6; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+  a { color: inherit; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .btn { max-width: 100%; box-sizing: border-box; }
+    ol, ul { padding-inline-start: 1.45rem; }
+    li { margin-block: .45rem; }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <nav><a href="#ja">日本語</a> ・ <a href="#tw" lang="zh-Hant">繁體中文</a></nav>
     <h1>Almighty VRM &amp; VRChat Avatar Checker (VCC / ALCOM)</h1>
     <p>Unity 2022.3（VRChat SDK3）対応の無料ローカル診断パッケージ（MITライセンス・日本語 / 繁體中文 / English UI内蔵）。モデルデータは外部送信されません。</p>
 
@@ -27,34 +33,51 @@
       <code>https://almighty.you/vpm/index.json</code>
       <div class="btns">
         <a class="btn primary" href="vcc://vpm/addRepo?url=https%3A%2F%2Falmighty.you%2Fvpm%2Findex.json">VCC / ALCOM にワンクリック追加</a>
-        <a class="btn" href="https://almighty.you/ja/vcc">日本語ガイド (/ja/vcc)</a>
-        <a class="btn" href="https://almighty.you/zh-tw/vcc">繁體中文指南 (/zh-tw/vcc)</a>
+        <a class="btn" href="https://almighty.you/ja/vcc?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_ja">日本語のインストール手順</a>
+        <a class="btn" lang="zh-Hant" href="https://almighty.you/zh-tw/vcc?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_tw">繁體中文安裝說明</a>
       </div>
     </div>
 
-    <h2>日本語：関連ブラウザ3Dツール（登録不要・無料枠あり）</h2>
+    <section id="ja" lang="ja">
+      <h2>PC 版と Quest 版の違いを調べる</h2>
+      <ol>
+        <li><a href="https://founden-bot.github.io/free-vrm-avatars/ja/#singer">シンガーの VRChat 用 ZIP をダウンロード</a>。解凍して、PC と Quest の各フォルダを Unity に読み込みます。2 つの FBX をそれぞれシーンに置きます。</li>
+        <li>「Tools &gt; Almighty 3D &gt; VRM &amp; VRChat Checker」を開き、Hierarchy で PC 版の親オブジェクトを選びます。「診断を実行」を押し、「レポートをコピー」で結果を保存します。</li>
+        <li>Quest 版の親オブジェクトに切り替えて、三角形の数とマテリアルスロット数を比べます。元の FBX の三角形は PC 版が 58,972、Quest 版が 9,773 です。</li>
+      </ol>
+      <p>ランクは目安です。アップロード前に VRChat SDK の Builder でも確認してください。</p>
+      <h3>ブラウザで VRM を編集する</h3>
     <ul>
-      <li><a href="https://almighty.you/ja/vrm-optimizer">VRM軽量化・ポリゴン削減ツール（無料・端末内処理）</a></li>
-      <li><a href="https://almighty.you/ja/vrm-version-converter">VRM 1.0 / 0.x バージョン変換（VSeeFace・VRChat対応）</a></li>
-      <li><a href="https://almighty.you/ja/image-to-vrm">イラスト1枚からオリジナルVRM作成（無料プレビュー後 ¥800）</a></li>
-      <li><a href="https://almighty.you/ja/unlimited">Unlimitedパス・AIクレジット料金（¥160〜・買い切り）</a></li>
+      <li><a href="https://almighty.you/ja/vrm-optimizer?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_ja">VRM軽量化・ポリゴン削減ツール（無料・端末内処理）</a></li>
+      <li><a href="https://almighty.you/ja/vrm-version-converter?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_ja">VRM 1.0 / 0.x バージョン変換（VSeeFace・VRChat対応）</a></li>
+      <li><a href="https://almighty.you/ja/image-to-vrm?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_ja">イラスト1枚からオリジナルVRM作成（無料プレビュー後 ¥800）</a></li>
     </ul>
+      <p>ファイル変換などに使える Unlimited は、期間限定の買い切りパスか、月額 5 米ドルの自動更新プランを選べます。小物の生成に使う Studio クレジットは買い切りです。アバターの購入は別料金です。 <a href="https://almighty.you/ja/unlimited?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_ja">料金を見る</a></p>
+    </section>
 
-    <h2>繁體中文：台灣 VRChat / VTuber / Unity 創作者工具</h2>
+    <section id="tw" lang="zh-Hant">
+      <h2>比較 PC 版與 Quest 版的模型</h2>
+      <ol>
+        <li><a href="https://founden-bot.github.io/free-vrm-avatars/tw/#singer">下載歌手的 VRChat 壓縮檔</a>。解壓縮後，把 PC 和 Quest 兩個資料夾匯入 Unity，再將兩個 FBX 分別拖進場景。</li>
+        <li>開啟「Tools &gt; Almighty 3D &gt; VRM &amp; VRChat Checker」，在 Hierarchy 選取 PC 版的根物件。按「開始檢查」，再按「複製報告」保留結果。</li>
+        <li>改選 Quest 版的根物件，對照三角面數和材質槽數。原始 FBX 的 PC 版有 58,972 個三角面，Quest 版有 9,773 個。</li>
+      </ol>
+      <p>效能等級是估算值，上傳前請再用 VRChat SDK 的 Builder 確認。</p>
+      <h3>在瀏覽器裡編輯 VRM</h3>
     <ul>
-      <li><a href="https://almighty.you/zh-tw/vrm-optimizer">VRM 減面與效能優化工具（免費・免上傳）</a></li>
-      <li><a href="https://almighty.you/zh-tw/vrm-version-converter">VRM 1.0 / 0.x 版本互轉工具</a></li>
-      <li><a href="https://almighty.you/zh-tw/image-to-vrm">單張立繪生成專屬 VRM 角色（先免費 3D 預覽，NT$160 下載）</a></li>
-      <li><a href="https://almighty.you/zh-tw/unlimited">Unlimited 通行證與新台幣點數包（NT$33 起・一次買斷）</a></li>
+      <li><a href="https://almighty.you/zh-tw/vrm-optimizer?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_tw">VRM 減面與效能優化工具（免費・免上傳）</a></li>
+      <li><a href="https://almighty.you/zh-tw/vrm-version-converter?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_tw">VRM 1.0 / 0.x 版本互轉工具</a></li>
+      <li><a href="https://almighty.you/zh-tw/image-to-vrm?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_tw">單張立繪生成專屬 VRM 角色（先免費 3D 預覽，NT$160 下載）</a></li>
     </ul>
-  </div>
-
-<section style="margin-top:28px;padding-top:20px;border-top:1px solid #e5e7eb">
+      <p>檔案轉換等工具的 Unlimited 有單次購買的限時通行證，也有每月 5 美元、自動續訂的月費方案。製作 3D 道具的 Studio 點數包只收一次費用。購買角色須另付費。 <a href="https://almighty.you/zh-tw/unlimited?utm_source=github&amp;utm_medium=guide&amp;utm_campaign=vpm_tw">查看方案與價格</a></p>
+    </section>
+  <section lang="en">
   <h2>English &amp; 한국어 Install Pages</h2>
   <ul>
     <li><a href="https://almighty.you/vcc">English VCC / ALCOM Install Page</a> · <a href="https://almighty.you/image-to-vrm">Image to VRM ($5, free 3D preview)</a> · <a href="https://dev.to/almighty3d/building-a-zero-upload-vrchat-vcc-alcom-avatar-performance-checker-mit-vpm-repo-1116">DEV.to Technical Guide</a></li>
-    <li><a href="https://almighty.you/ko/vcc">한국어 VCC / ALCOM 설치 안내</a> · <a href="https://almighty.you/ko/image-to-vrm">일러스트로 VRM 아바타 생성</a> · <a href="https://almighty.you/ko/unlimited">원화 Unlimited 패스 (카카오페이·네이버페이)</a></li>
+    <li lang="ko"><a href="https://almighty.you/ko/vcc">한국어 VCC / ALCOM 설치 안내</a> · <a href="https://almighty.you/ko/image-to-vrm">일러스트로 VRM 아바타 생성</a> · <a href="https://almighty.you/ko/unlimited">Unlimited 요금 안내</a></li>
   </ul>
 </section>
+  </div>
 </body>
 </html>
