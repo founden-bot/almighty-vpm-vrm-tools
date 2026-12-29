@@ -57,3 +57,9 @@ Unity Editor 内で選択中のアバター / VRM の以下の項目を1クリ�
 ## License
 
 MIT License. Copyright (c) 2026 O-mega Enterprise, Inc. (Almighty 3D).
+
+## Official Install Pages
+- English: https://almighty.you/vcc
+- 日本語: https://almighty.you/ja/vcc
+- 繁體中文: https://almighty.you/zh-tw/vcc
+- 한국어: https://almighty.you/ko/vcc ([README.ko.md](./README.ko.md))
