@@ -1,5 +1,7 @@
 # VRChat VCC / ALCOM 無料アバター性能チェッカー ＆ VRM/MMD リソース（Almighty）
 
+**OpenUPM 公式掲載済み:** `openupm add you.almighty.vrm-checker` ([OpenUPM パッケージページ](https://openupm.com/packages/you.almighty.vrm-checker/))
+
 [English](README.md) | **日本語** | [繁體中文](README.zh-TW.md) | [한국어](README.ko.md)
 
 VTuber（VSeeFace・Warudo・Animaze）、VRChat（PC / Quest）、MikuMikuDance（MMD / PMX）、Blender、Unity、Godot でそのまま使える **CC0（商用利用可・改変可・クレジット不要）** のリグ済み 3D アバターとステージの配布リポジトリです。
