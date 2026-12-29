@@ -63,3 +63,8 @@ MIT License. Copyright (c) 2026 O-mega Enterprise, Inc. (Almighty 3D).
 - 日本語: https://almighty.you/ja/vcc
 - 繁體中文: https://almighty.you/zh-tw/vcc
 - 한국어: https://almighty.you/ko/vcc ([README.ko.md](./README.ko.md))
+
+## Marketplace Mirrors & Technical Writeups
+- **BOOTH.pm (0 JPY Free Download):** https://almighty3d.booth.pm/items/9555906
+- **Qiita Guide (Japanese):** https://qiita.com/almighty3d/items/fccc34faacad54aed4df
+- **DEV.to Guide (English):** https://dev.to/almighty3d/building-a-zero-upload-vrchat-vcc-alcom-avatar-performance-checker-mit-vpm-repo-1116
